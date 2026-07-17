@@ -1,0 +1,10 @@
+# Dependencies (chạy `npm install` để tạo lại — không commit)
+node_modules/
+
+# Build output (chạy `npm run build` để tạo lại)
+dist/
+
+# Logs & OS junk
+*.log
+.DS_Store
+Thumbs.db
