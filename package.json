@@ -1,0 +1,15 @@
+{
+  "name": "grow-up",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Nuoi Lon Truoc Tai Hoa - pixel roguelite, grow your tree before disaster strikes",
+  "scripts": {
+    "test": "vitest run",
+    "simulate": "node tests/simulate.js",
+    "build": "node build.js"
+  },
+  "devDependencies": {
+    "vitest": "^3.0.0"
+  }
+}

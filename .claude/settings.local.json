@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Remove-Item \"C:\\\\Users\\\\HP\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\D--Liem-growUp\\\\812f4f98-cda0-4ab1-8e28-b51f3ebe4a83\\\\scratchpad\\\\shot.b64\" -Confirm:$false)",
+      "PowerShell(node \"C:\\\\Users\\\\HP\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\D--Liem-growUp\\\\812f4f98-cda0-4ab1-8e28-b51f3ebe4a83\\\\scratchpad\\\\shot-server.js\")",
+      "PowerShell($conn = Get-NetTCPConnection -LocalPort 8124 -State Listen -ErrorAction SilentlyContinue; if \\($conn\\) { Stop-Process -Id $conn[0].OwningProcess -Force -Confirm:$false; 'shot server stopped' } else { 'not running' })",
+      "PowerShell(npm test)",
+      "PowerShell(npm test 2>&1)",
+      "Bash(node \"C:\\\\Users\\\\HP\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\D--Liem-growUp\\\\812f4f98-cda0-4ab1-8e28-b51f3ebe4a83\\\\scratchpad\\\\shot-server.js\")"
+    ]
+  }
+}
